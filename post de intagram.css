@@ -1,0 +1,71 @@
+#fondo{
+    background-color: #060404;
+  width: 100%;
+}
+#post{
+margin: 15px auto;
+width: 400px;
+margin-top: 70px;
+border-color: #060404;
+border-width: 40px;
+border-style: solid;
+background-color: #ffffff;
+
+}
+.cabezal{
+  
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    padding: 10px;
+    align-items:self-start;
+    margin-bottom:5px;
+    justify-content: space-between;
+   height: 45px;
+   margin-bottom:20px;
+}
+.hijo{
+  display: flex;
+  margin: 0px;
+  flex-direction: column;
+  margin-right:165px;
+  margin-top: 20px;
+ 
+}
+.hijo h1{
+  font-size: 20px;
+  margin:0%;
+}
+.hijo p{
+  font-size: 12px;
+  margin: 0%;
+  coor:gray;
+}
+.fa-ellipsis-vertical{
+  font-size: 25px;
+  margin-top: 20px;
+}
+
+.img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 10px;
+    float: left;
+  padding-top: 10px;
+  padding-bottom: 8px;
+}
+.img4{
+    width: 100%
+}
+.botones{
+  display: flex;
+ font-size: 20px;
+ gap:10px;
+ align-items: center;
+
+
+}
+.guardar{
+ margin-left: 290px;
+}
